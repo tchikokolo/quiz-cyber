@@ -1,6 +1,6 @@
 # CyberQuiz
 
-CyberQuiz est une application Web en JavaScript : un **jeu de quiz sur la cybersécurité**.
+CyberQuiz est une application Web en JavaScript : un **jeude quiz sur la cybersécurité**.
 
 ce quiz a pour objectif de ** former les élèves, les professeurs et le personnel du lycée** de manière interactive sur :
 - le fonctionnement du **SI** *(Système d'Information)*du lycée,
